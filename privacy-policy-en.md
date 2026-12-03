@@ -2,33 +2,35 @@
 
 LingMirror (hereinafter referred to as the "App") is a mobile language learning application that prioritizes local offline processing to minimize personal data uploads. **The App requires no account registration and does not collect registration information such as your name, phone number or email address.** This policy explains how we collect, use, and store your information.
 
-Effective: 2026-11-05 · Updated: 2026-11-24
+Effective: 2026-11-05 · Updated: 2026-11-26
 
 ## 1. Information We Collect
 
 1.1 **Audio recordings**: Microphone audio is captured in real time only when you start a shadowing practice. The audio is held in memory solely for real-time analysis and is released immediately once analysis completes — never saved as a file, and never automatically uploaded to any server.
 
-1.2 **Device identifier**: Read from the app-scoped identifier provided by the system (identifierForVendor on iOS, ANDROID_ID on Android), or generated locally at random if the system does not provide one. It normally stays on your device and is compared locally to validate membership status and membership entitlements. When you take part in the cloud leaderboard or claim leaderboard rewards, the App uploads the device identifier together with your anonymous leaderboard ID to our cloud server, solely to associate your leaderboard rank with your device so that membership rewards can be granted to that device. Apart from these cases the identifier is not uploaded and is not shared with any third party. In addition, when you voluntarily copy and report the Device ID, you provide it to us for membership verification.
+1.2 **Device identifier**: Read from the app-scoped identifier provided by the system (identifierForVendor on iOS, ANDROID_ID on Android), or generated locally at random if the system does not provide one. It normally stays on your device and is compared locally to validate membership status and membership entitlements. In the following cases the App uploads the device identifier to our cloud server over an encrypted network connection: (1) when you activate with an authorization code, submitted together with the code to verify the authorization and bind it to your device; (2) after a subscription purchase, submitted together with the product ID, store receipt and order ID to verify the subscription receipt and restore and maintain membership; (3) when issuing a membership-status credential to your device; (4) when you take part in the cloud leaderboard or claim leaderboard rewards, uploaded together with your anonymous leaderboard ID to associate your rank with your device and grant rewards; (5) when delivering in-app messages, stored and displayed keyed by the device identifier. This information is used solely for authorization verification, subscription-receipt verification, membership maintenance, leaderboard association and message display; it is never used for advertising or profiling, and is not linked to your real name, contact details or other identity information. Apart from these cases the identifier is not uploaded and is not shared with any third party. In addition, when you voluntarily copy and report the Device ID, you provide it to us for membership verification.
 
 1.3 **App logs**: Used only to diagnose crashes. Not used for advertising.
 
 1.4 We do NOT collect: contacts, precise location, SMS, call logs, health data, or the list of installed apps. The leaderboard avatar is a locally generated Emoji; the App does not access or upload your photo library and requests no camera permission.
 
+1.5 **Support-application materials (only when you apply):** If you apply by email for free access, you may voluntarily provide your school, grade and evidence of financial hardship (such as a student-loan agreement, a minimum-living-security certificate, or a statement issued by your school). Such materials are sent by you in the email and are used solely to review eligibility; please mask sensitive details such as ID numbers, home address and bank account numbers before sending. We never ask for them proactively and never request information unrelated to the review. We will complete the review and reply within 7 business days of receiving your email. Once the review is complete we delete the original materials and retain only the outcome (whether approved and for how long).
+
 ## 2. Use of Information
 
 2.1 **Local audio**: Used for on-device speech recognition and analysis of speaking rate, pauses, filler words and volume.
 
-2.2 **Device ID**: Compared on-device locally to validate membership status and membership entitlements. When you take part in the cloud leaderboard or claim leaderboard rewards, it is uploaded together with your anonymous leaderboard ID, solely to associate your leaderboard rank with membership reward issuance; it is never used for advertising or profiling.
+2.2 **Device ID**: Compared on-device locally to validate membership status. It is uploaded over an encrypted connection during authorization-code activation, subscription-receipt verification, membership-status issuance, leaderboard association and in-app message delivery, to verify the authorization, verify the subscription purchase receipt (product ID, receipt, order ID), maintain membership, associate leaderboard rank and display messages; it is never used for advertising or profiling and is not linked to your identity.
 
 2.3 **Logs**: Used to fix bugs and improve the product.
 
 ## 3. Information Sharing
 
-The developer does not sell, rent or trade your personal data with third parties. When you take part in the cloud leaderboard, we upload your anonymous ID, the nickname you set, an emoji avatar, your weekly points and the device identifier used to associate membership entitlements to our cloud server for leaderboard display, ranking and reward issuance; these data do not contain your real name, contact information, audio or precise location. Data is disclosed to third parties only when required by applicable law or by a competent authority in accordance with legal process.
+The developer does not sell, rent or trade your personal data with third parties. The information involved in this App is limited to: the device identifier (used on-device to validate membership entitlements, and uploaded to our server during authorization-code activation, subscription-receipt verification, membership-status issuance, leaderboard association and in-app message delivery), the authorization code, subscription purchase receipts (product ID, store receipt, order ID), and local practice data (scores and points, stored on-device only). When you take part in the cloud leaderboard, we upload an anonymous ID, the nickname you set, an emoji avatar, your weekly points and the device identifier used to associate membership entitlements to our cloud server for leaderboard display, ranking and reward issuance. The anonymous ID is generated randomly on your device and does not contain your real name, contact information, audio or precise location. The App does not collect your contacts, SMS or other sensitive information. We disclose this information to third parties only when required by applicable law or by a competent authority in accordance with legal process.
 
 ## 4. Data Storage & Deletion
 
-The App does not save any audio files; audio is released immediately after real-time analysis. No audio data is stored on our servers. The leaderboard avatar is an Emoji generated locally by the App and does not contain or access any of your photos. Local practice data (such as score records) remain on your device until you delete them in the App or uninstall the App. When you take part in the cloud leaderboard, only your anonymous ID, nickname, emoji avatar, weekly points and the device identifier used to associate membership entitlements are uploaded to the cloud, for leaderboard display, ranking and reward issuance. Cloud reward records (rank, reward days, claim status) and their binding to the device identifier are retained on our servers so that membership rewards can be settled across devices. The in-app messaging feature stores, keyed by device identifier, the titles, bodies, read status and creation time of system messages delivered to you, so that notifications can be shown inside the App; you may delete any single message or clear all messages in the App's "System Messages" page, after which the server no longer retains those message records. You may stop taking part in the leaderboard at any time in the App; once you do, new results are no longer uploaded. If you need us to delete cloud-stored leaderboard data or device-identifier bindings, you may contact us and we will assist upon verification.
+The App does not save any audio files; audio is released immediately after real-time analysis. No audio data is stored on our servers. The leaderboard avatar is an Emoji generated locally by the App and does not contain or access any of your photos. Local practice data (such as score records) remain on your device until you delete them in the App or uninstall the App. When you take part in the cloud leaderboard, only your anonymous ID, nickname, emoji avatar, weekly points and the device identifier used to associate membership entitlements are uploaded to the cloud, for leaderboard display, ranking and reward issuance. Cloud reward records (rank, reward days, claim status) and their binding to the device identifier are retained on our servers so that membership rewards can be settled across devices. The binding between an authorization code and a device identifier, and subscription-verification records (product ID, order ID, receipt, membership type and expiry) are retained on our servers to verify membership across devices, prevent duplicate order redemption, and restore membership after a device change. The in-app messaging feature stores, keyed by device identifier, the titles, bodies, read status and creation time of system messages delivered to you, so that notifications can be shown inside the App; you may delete any single message or clear all messages in the App's "System Messages" page, after which the server no longer retains those message records. You may stop taking part in the leaderboard at any time in the App; once you do, new results are no longer uploaded. If you need us to delete cloud-stored leaderboard data or device-identifier bindings, you may contact us and we will assist upon verification.
 
 ## 5. Permissions
 
@@ -41,13 +43,13 @@ The App does not save any audio files; audio is released immediately after real-
 
 ## 6. Third-Party Services
 
-6.1 **Apple App Store**: Used for processing subscription purchases and renewals. Payment information is handled directly by Apple; the developer cannot access your credit card number or billing address.
+6.1 **App Store Billing**: Processes membership/subscription purchases and renewals. The iOS version is billed through Apple's App Store; any future version distributed via Google Play would be billed through Google Play. After purchase, the product ID, store receipt and order ID are sent to our server together with the device identifier to verify the subscription and restore membership. Payment information is handled directly by the corresponding store; the developer never receives your card number or billing address.
 
 6.2 **CDN (Content Delivery Network)**: Used for downloading speech recognition models and practice content packages. This is publicly read-only resource retrieval that does not carry your personal information, recordings, or device identifier.
 
 6.3 **Cloud leaderboard and reward storage (Cloudflare D1 database)**: When you take part in the cloud leaderboard or claim leaderboard rewards, we store the anonymous ID, nickname, emoji avatar and weekly points you upload, as well as the device identifier used to associate membership entitlements and the reward records (rank, reward days, claim status), for leaderboard display, ranking and membership reward settlement. No audio is stored. This processing is subject to Cloudflare's privacy policy.
 
-6.4 **Vosk (on-device speech recognition engine)**: Both the Android and iOS versions run entirely offline on your device; audio never leaves the device.
+6.4 **Vosk (on-device speech recognition engine)**: Both the Android and iOS versions run entirely offline on your device; audio never leaves the device. The App never uploads audio or recognition results to its own servers.
 
 6.5 **Screen wake lock (wakelock_plus)**: Keeps the screen from sleeping only on the shadowing page and restores it when leaving; it collects no information.
 
@@ -60,6 +62,10 @@ The App does not save any audio files; audio is released immediately after real-
 6.9 **Audio playback and recording (audioplayers / record / flutter_tts)**: All processed locally; audio is not uploaded.
 
 6.10 **File picker and share (file_picker / share_plus)**: Triggered only when you actively import a voice pack, change your avatar, or share a check-in result. Selected files are processed locally and are never uploaded to any server.
+
+6.11 **Permission management (permission_handler)**: Used only to request necessary system permissions such as microphone and notifications and to explain when you decline; it collects no information itself.
+
+6.12 **Opening external links (url_launcher)**: Called only when you actively tap the contact email or a merchant page, handing the link to the system browser; it does not read your browsing content.
 
 ## 7. Children's Privacy
 
