@@ -78,7 +78,7 @@ This Policy may be updated. Changes will be displayed on this page; material cha
 For any questions, concerns or complaints about this Privacy Policy, please contact the developer:
 
 - Email: l445659082@gmail.com
-- Developer: LingMirror Developer
+- Developer: Junlong Liu
 - Response time: Usually within 7 business days
 
 ## 11. Precedence
